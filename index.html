@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forge | Elite Fitness</title>
+    <meta name="description" content="Forge Elite Fitness: Premium gym offering state-of-the-art equipment, personal training, and group classes.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- BoxIcons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Glowing Orbs for Glassmorphism -->
+    <div class="bg-glow-orb orb-1"></div>
+    <div class="bg-glow-orb orb-2"></div>
+    <div class="bg-glow-orb orb-3"></div>
+
+    <!-- Header / Nav -->
+    <header class="header">
+        <a href="#" class="logo">FORGE<span>.</span></a>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <div class="menu-btn" id="menu-btn">
+            <i class='bx bx-menu'></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content fade-in-up">
+            <h1>UNLEASH YOUR <br><span class="text-gradient">TRUE POTENTIAL</span></h1>
+            <p>Join the elite. Forge your body with state-of-the-art equipment, world-class trainers, and a community built on relentless progress.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Join Now</a>
+                <a href="#services" class="btn btn-secondary">Explore Services</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title fade-in-up">PREMIUM <span>SERVICES</span></h2>
+        
+        <div class="services-grid">
+            <div class="service-card slide-in-left">
+                <i class='bx bx-dumbbell'></i>
+                <h3>Personal Training</h3>
+                <p>1-on-1 sessions tailored to your goals. Our elite coaches will push you beyond your limits.</p>
+            </div>
+            
+            <div class="service-card slide-in-bottom">
+                <i class='bx bx-cycling'></i>
+                <h3>Group Classes</h3>
+                <p>High-energy group workouts designed to burn fat, build muscle, and foster team spirit.</p>
+            </div>
+            
+            <div class="service-card slide-in-bottom">
+                <i class='bx bx-restaurant'></i>
+                <h3>Nutrition Experts</h3>
+                <p>Fuel your body right. Custom meal plans and dietary advice from certified nutritionists.</p>
+            </div>
+            
+            <div class="service-card slide-in-right">
+                <i class='bx bxs-hot'></i>
+                <h3>Sauna & Recovery</h3>
+                <p>Recover faster with our luxury sauna, cold plunges, and massage therapy facilities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-flex">
+            <div class="about-text fade-in-up">
+                <h2 class="section-title" style="margin-bottom: 1.5rem; text-align: left;">ABOUT <span>FORGE</span></h2>
+                <p style="color: var(--color-text-muted); font-size: 1.1rem; margin-bottom: 1.5rem;">Established in 2026, Forge Elite Fitness was built on a simple premise: provide a state-of-the-art environment for individuals to push their limits. We are more than a gym; we are a community of dedicated athletes, beginners, and fitness enthusiasts.</p>
+                <p style="color: var(--color-text-muted); font-size: 1.1rem; margin-bottom: 2.5rem;">Our facility features the best equipment in the industry, and our trainers are hand-picked experts ready to guide your transformation.</p>
+                <a href="#contact" class="btn btn-primary">START YOUR JOURNEY</a>
+            </div>
+            
+            <div class="about-container fade-in-up">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Expert Trainers</p>
+                </div>
+                <div class="stat">
+                    <h3>15k+</h3>
+                    <p>Active Members</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Facility Access</p>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Results</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <h2 class="section-title fade-in-up">ELITE <span>MEMBERSHIPS</span></h2>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card slide-in-left">
+                <h3>BASIC</h3>
+                <div class="price"><span>$</span>49<span>/mo</span></div>
+                <ul class="features">
+                    <li><i class='bx bx-check'></i> 24/7 Gym Access</li>
+                    <li><i class='bx bx-check'></i> Basic Equipment Use</li>
+                    <li><i class='bx bx-check'></i> Locker Room Access</li>
+                    <li><i class='bx bx-x' style='color: var(--color-text-muted);'></i> No Group Classes</li>
+                    <li><i class='bx bx-x' style='color: var(--color-text-muted);'></i> No Personal Training</li>
+                </ul>
+                <a href="#contact" class="btn btn-secondary" style="width: 100%;">Choose Plan</a>
+            </div>
+            
+            <div class="pricing-card premium slide-in-bottom">
+                <div class="popular-badge">MOST POPULAR</div>
+                <h3>PRO</h3>
+                <div class="price"><span>$</span>89<span>/mo</span></div>
+                <ul class="features">
+                    <li><i class='bx bx-check'></i> 24/7 Gym Access</li>
+                    <li><i class='bx bx-check'></i> Full Equipment Use</li>
+                    <li><i class='bx bx-check'></i> All Group Classes</li>
+                    <li><i class='bx bx-check'></i> Sauna & Recovery</li>
+                    <li><i class='bx bx-x' style='color: var(--color-text-muted);'></i> No Personal Training</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width: 100%;">Choose Plan</a>
+            </div>
+
+            <div class="pricing-card slide-in-right">
+                <h3>ELITE</h3>
+                <div class="price"><span>$</span>149<span>/mo</span></div>
+                <ul class="features">
+                    <li><i class='bx bx-check'></i> 24/7 Gym Access</li>
+                    <li><i class='bx bx-check'></i> Full Facility Access</li>
+                    <li><i class='bx bx-check'></i> All Group Classes</li>
+                    <li><i class='bx bx-check'></i> Sauna & Recovery</li>
+                    <li><i class='bx bx-check'></i> 4 PT Sessions/mo</li>
+                </ul>
+                <a href="#contact" class="btn btn-secondary" style="width: 100%;">Choose Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title fade-in-up">MEMBER <span>STORIES</span></h2>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card slide-in-left">
+                <div class="quote"><i class='bx bxs-quote-left'></i></div>
+                <p>"Joining Forge was the best decision of my life. The trainers actually care about your progress and the community is incredibly supportive."</p>
+                <div class="client-info">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client 1">
+                    <div>
+                        <h4>Mark Johnson</h4>
+                        <span>Member for 2 years</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card slide-in-bottom">
+                <div class="quote"><i class='bx bxs-quote-left'></i></div>
+                <p>"The equipment is top tier and always clean. The group classes kick my ass every time, but I keep coming back for more. Highly recommend!"</p>
+                <div class="client-info">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client 2">
+                    <div>
+                        <h4>Sarah Williams</h4>
+                        <span>Pro Plan Member</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card slide-in-right">
+                <div class="quote"><i class='bx bxs-quote-left'></i></div>
+                <p>"From the sauna to the personal training, everything screams elite. It's expensive but absolutely worth every penny if you are serious."</p>
+                <div class="client-info">
+                    <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Client 3">
+                    <div>
+                        <h4>David Chen</h4>
+                        <span>Elite Member</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers" id="trainers">
+        <h2 class="section-title fade-in-up">MEET THE <span>EXPERTS</span></h2>
+        
+        <div class="trainers-grid">
+            <div class="trainer-card fade-in-up">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1000&auto=format&fit=crop" alt="Trainer 1">
+                    <div class="trainer-socials">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>James Carter</h3>
+                    <p>Head Coach & Strength</p>
+                </div>
+            </div>
+            
+            <div class="trainer-card fade-in-up">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1000&auto=format&fit=crop" alt="Trainer 2">
+                    <div class="trainer-socials">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>Elena Rossi</h3>
+                    <p>HIIT & Cardio Specialist</p>
+                </div>
+            </div>
+            
+            <div class="trainer-card fade-in-up">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1000&auto=format&fit=crop" alt="Trainer 3">
+                    <div class="trainer-socials">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="trainer-info">
+                    <h3>Marcus Thorne</h3>
+                    <p>Nutrition & Recovery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="section-title fade-in-up">READY TO <span>DOMINATE?</span></h2>
+        
+        <div class="contact-container">
+            <div class="contact-info fade-in-up">
+                <h3>Get In Touch</h3>
+                <p>Take the first step towards your transformation. Visit us or send a message.</p>
+                <div class="info-item">
+                    <i class='bx bxs-map'></i>
+                    <span>123 Elite Avenue, NY 10001</span>
+                </div>
+                <div class="info-item">
+                    <i class='bx bxs-envelope'></i>
+                    <span>join@forgefitness.com</span>
+                </div>
+                <div class="info-item">
+                    <i class='bx bxs-phone'></i>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+            </div>
+            
+            <form class="contact-form fade-in-up" id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <input type="text" id="subject" placeholder="Subject" required>
+                </div>
+                <textarea id="message" cols="30" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">FORGE<span>.</span></div>
+            <p>Forging elite fitness since 2026.</p>
+            <div class="socials">
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Forge Elite Fitness. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/15551234567?text=Hi%20Forge%20Fitness!%20I'm%20interested%20in%20joining%20your%20gym." target="_blank" class="whatsapp-float">
+        <i class='bx bxl-whatsapp'></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
